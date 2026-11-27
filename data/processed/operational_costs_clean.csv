@@ -1,0 +1,217 @@
+month_start,year,month,month_name,category,cost_npr
+2023-01-01,2023,1,January,Housekeeping,289556.07
+2023-01-01,2023,1,January,F&B Operations,146233.24
+2023-01-01,2023,1,January,Front Desk,145536.07
+2023-01-01,2023,1,January,Maintenance,125470.7
+2023-01-01,2023,1,January,Utilities,120601.02
+2023-01-01,2023,1,January,Marketing,77244.2
+2023-01-01,2023,1,January,Admin & HR,128535.28
+2023-01-01,2023,1,January,Security,57907.2
+2023-01-01,2023,1,January,IT Systems,40263.05
+2023-02-01,2023,2,February,Housekeeping,275480.27
+2023-02-01,2023,2,February,F&B Operations,163609.46
+2023-02-01,2023,2,February,Front Desk,157479.03
+2023-02-01,2023,2,February,Maintenance,118093.25
+2023-02-01,2023,2,February,Utilities,143567.57
+2023-02-01,2023,2,February,Marketing,84030.32
+2023-02-01,2023,2,February,Admin & HR,135491.03
+2023-02-01,2023,2,February,Security,59460.76
+2023-02-01,2023,2,February,IT Systems,41904.63
+2023-03-01,2023,3,March,Housekeeping,286287.83
+2023-03-01,2023,3,March,F&B Operations,196179.55
+2023-03-01,2023,3,March,Front Desk,152899.19
+2023-03-01,2023,3,March,Maintenance,118321.65
+2023-03-01,2023,3,March,Utilities,156484.13
+2023-03-01,2023,3,March,Marketing,99854.06
+2023-03-01,2023,3,March,Admin & HR,127748.84
+2023-03-01,2023,3,March,Security,61612.87
+2023-03-01,2023,3,March,IT Systems,39004.35
+2023-04-01,2023,4,April,Housekeeping,288310.55
+2023-04-01,2023,4,April,F&B Operations,191135.46
+2023-04-01,2023,4,April,Front Desk,145760.86
+2023-04-01,2023,4,April,Maintenance,123037.13
+2023-04-01,2023,4,April,Utilities,159324.2
+2023-04-01,2023,4,April,Marketing,101924.4
+2023-04-01,2023,4,April,Admin & HR,133690.31
+2023-04-01,2023,4,April,Security,58543.81
+2023-04-01,2023,4,April,IT Systems,38292.32
+2023-05-01,2023,5,May,Housekeeping,270658.1
+2023-05-01,2023,5,May,F&B Operations,171666.71
+2023-05-01,2023,5,May,Front Desk,155204.91
+2023-05-01,2023,5,May,Maintenance,118596.67
+2023-05-01,2023,5,May,Utilities,127747.13
+2023-05-01,2023,5,May,Marketing,77561.3
+2023-05-01,2023,5,May,Admin & HR,126305.61
+2023-05-01,2023,5,May,Security,62878.11
+2023-05-01,2023,5,May,IT Systems,38681.09
+2023-06-01,2023,6,June,Housekeeping,268412.68
+2023-06-01,2023,6,June,F&B Operations,138029.2
+2023-06-01,2023,6,June,Front Desk,151731.17
+2023-06-01,2023,6,June,Maintenance,120417.86
+2023-06-01,2023,6,June,Utilities,107098.89
+2023-06-01,2023,6,June,Marketing,82634.91
+2023-06-01,2023,6,June,Admin & HR,132578.61
+2023-06-01,2023,6,June,Security,59546.56
+2023-06-01,2023,6,June,IT Systems,38936.91
+2023-07-01,2023,7,July,Housekeeping,289555.38
+2023-07-01,2023,7,July,F&B Operations,108261.25
+2023-07-01,2023,7,July,Front Desk,150510.09
+2023-07-01,2023,7,July,Maintenance,122312.09
+2023-07-01,2023,7,July,Utilities,95679.82
+2023-07-01,2023,7,July,Marketing,81962.23
+2023-07-01,2023,7,July,Admin & HR,132112.58
+2023-07-01,2023,7,July,Security,62253.93
+2023-07-01,2023,7,July,IT Systems,39461.57
+2023-08-01,2023,8,August,Housekeeping,283568.22
+2023-08-01,2023,8,August,F&B Operations,124813.27
+2023-08-01,2023,8,August,Front Desk,151354.9
+2023-08-01,2023,8,August,Maintenance,124836.03
+2023-08-01,2023,8,August,Utilities,101451.7
+2023-08-01,2023,8,August,Marketing,80387.88
+2023-08-01,2023,8,August,Admin & HR,134492.63
+2023-08-01,2023,8,August,Security,59937.41
+2023-08-01,2023,8,August,IT Systems,40120.65
+2023-09-01,2023,9,September,Housekeeping,282303.83
+2023-09-01,2023,9,September,F&B Operations,166734.38
+2023-09-01,2023,9,September,Front Desk,153338.1
+2023-09-01,2023,9,September,Maintenance,115177.51
+2023-09-01,2023,9,September,Utilities,148685.83
+2023-09-01,2023,9,September,Marketing,83061.76
+2023-09-01,2023,9,September,Admin & HR,128097.21
+2023-09-01,2023,9,September,Security,58358.36
+2023-09-01,2023,9,September,IT Systems,39551.59
+2023-10-01,2023,10,October,Housekeeping,288541.47
+2023-10-01,2023,10,October,F&B Operations,199441.07
+2023-10-01,2023,10,October,Front Desk,149518.86
+2023-10-01,2023,10,October,Maintenance,117049.32
+2023-10-01,2023,10,October,Utilities,186982.63
+2023-10-01,2023,10,October,Marketing,98147.03
+2023-10-01,2023,10,October,Admin & HR,132572.68
+2023-10-01,2023,10,October,Security,59147.35
+2023-10-01,2023,10,October,IT Systems,39318.8
+2023-11-01,2023,11,November,Housekeeping,275124.44
+2023-11-01,2023,11,November,F&B Operations,226271.75
+2023-11-01,2023,11,November,Front Desk,156963.61
+2023-11-01,2023,11,November,Maintenance,116497.74
+2023-11-01,2023,11,November,Utilities,184144.36
+2023-11-01,2023,11,November,Marketing,96677.8
+2023-11-01,2023,11,November,Admin & HR,130641.55
+2023-11-01,2023,11,November,Security,60249.59
+2023-11-01,2023,11,November,IT Systems,39800.18
+2023-12-01,2023,12,December,Housekeeping,279962.04
+2023-12-01,2023,12,December,F&B Operations,191374.99
+2023-12-01,2023,12,December,Front Desk,143829.07
+2023-12-01,2023,12,December,Maintenance,123963.4
+2023-12-01,2023,12,December,Utilities,146709.99
+2023-12-01,2023,12,December,Marketing,79652.11
+2023-12-01,2023,12,December,Admin & HR,125802.9
+2023-12-01,2023,12,December,Security,61888.84
+2023-12-01,2023,12,December,IT Systems,40368.17
+2024-01-01,2024,1,January,Housekeeping,286394.52
+2024-01-01,2024,1,January,F&B Operations,153710.43
+2024-01-01,2024,1,January,Front Desk,148394.39
+2024-01-01,2024,1,January,Maintenance,124963.72
+2024-01-01,2024,1,January,Utilities,139163.08
+2024-01-01,2024,1,January,Marketing,82942.72
+2024-01-01,2024,1,January,Admin & HR,133242.54
+2024-01-01,2024,1,January,Security,61166.4
+2024-01-01,2024,1,January,IT Systems,40348.84
+2024-02-01,2024,2,February,Housekeeping,282662.19
+2024-02-01,2024,2,February,F&B Operations,184334.17
+2024-02-01,2024,2,February,Front Desk,153763.67
+2024-02-01,2024,2,February,Maintenance,121864.1
+2024-02-01,2024,2,February,Utilities,133415.26
+2024-02-01,2024,2,February,Marketing,84864.3
+2024-02-01,2024,2,February,Admin & HR,130263.81
+2024-02-01,2024,2,February,Security,62662.28
+2024-02-01,2024,2,February,IT Systems,40854.23
+2024-03-01,2024,3,March,Housekeeping,267122.26
+2024-03-01,2024,3,March,F&B Operations,194807.92
+2024-03-01,2024,3,March,Front Desk,155890.23
+2024-03-01,2024,3,March,Maintenance,114621.37
+2024-03-01,2024,3,March,Utilities,167694.34
+2024-03-01,2024,3,March,Marketing,100122.57
+2024-03-01,2024,3,March,Admin & HR,124078.85
+2024-03-01,2024,3,March,Security,59241.59
+2024-03-01,2024,3,March,IT Systems,38120.68
+2024-04-01,2024,4,April,Housekeeping,266048.06
+2024-04-01,2024,4,April,F&B Operations,215237.83
+2024-04-01,2024,4,April,Front Desk,153728.67
+2024-04-01,2024,4,April,Maintenance,117473.66
+2024-04-01,2024,4,April,Utilities,155364.87
+2024-04-01,2024,4,April,Marketing,94588.88
+2024-04-01,2024,4,April,Admin & HR,135423.89
+2024-04-01,2024,4,April,Security,60753.34
+2024-04-01,2024,4,April,IT Systems,38642.24
+2024-05-01,2024,5,May,Housekeeping,285080.93
+2024-05-01,2024,5,May,F&B Operations,178170.71
+2024-05-01,2024,5,May,Front Desk,154320.41
+2024-05-01,2024,5,May,Maintenance,119358.39
+2024-05-01,2024,5,May,Utilities,141786.22
+2024-05-01,2024,5,May,Marketing,82978.88
+2024-05-01,2024,5,May,Admin & HR,124652.49
+2024-05-01,2024,5,May,Security,62554.18
+2024-05-01,2024,5,May,IT Systems,41536.41
+2024-06-01,2024,6,June,Housekeeping,282535.67
+2024-06-01,2024,6,June,F&B Operations,132172.11
+2024-06-01,2024,6,June,Front Desk,145916.12
+2024-06-01,2024,6,June,Maintenance,124013.49
+2024-06-01,2024,6,June,Utilities,106823.0
+2024-06-01,2024,6,June,Marketing,81642.38
+2024-06-01,2024,6,June,Admin & HR,125711.14
+2024-06-01,2024,6,June,Security,58282.94
+2024-06-01,2024,6,June,IT Systems,41940.81
+2024-07-01,2024,7,July,Housekeeping,279832.0
+2024-07-01,2024,7,July,F&B Operations,120179.36
+2024-07-01,2024,7,July,Front Desk,154945.95
+2024-07-01,2024,7,July,Maintenance,125778.12
+2024-07-01,2024,7,July,Utilities,100831.97
+2024-07-01,2024,7,July,Marketing,80651.34
+2024-07-01,2024,7,July,Admin & HR,135854.16
+2024-07-01,2024,7,July,Security,59192.73
+2024-07-01,2024,7,July,IT Systems,40430.56
+2024-08-01,2024,8,August,Housekeeping,289007.95
+2024-08-01,2024,8,August,F&B Operations,129010.91
+2024-08-01,2024,8,August,Front Desk,150357.59
+2024-08-01,2024,8,August,Maintenance,119014.31
+2024-08-01,2024,8,August,Utilities,102619.73
+2024-08-01,2024,8,August,Marketing,80643.01
+2024-08-01,2024,8,August,Admin & HR,132233.42
+2024-08-01,2024,8,August,Security,61825.31
+2024-08-01,2024,8,August,IT Systems,41364.51
+2024-09-01,2024,9,September,Housekeeping,273120.79
+2024-09-01,2024,9,September,F&B Operations,173561.95
+2024-09-01,2024,9,September,Front Desk,142875.51
+2024-09-01,2024,9,September,Maintenance,123573.07
+2024-09-01,2024,9,September,Utilities,131978.14
+2024-09-01,2024,9,September,Marketing,84010.64
+2024-09-01,2024,9,September,Admin & HR,128788.52
+2024-09-01,2024,9,September,Security,58003.61
+2024-09-01,2024,9,September,IT Systems,41183.26
+2024-10-01,2024,10,October,Housekeeping,271608.02
+2024-10-01,2024,10,October,F&B Operations,211957.73
+2024-10-01,2024,10,October,Front Desk,151003.14
+2024-10-01,2024,10,October,Maintenance,118320.36
+2024-10-01,2024,10,October,Utilities,167340.91
+2024-10-01,2024,10,October,Marketing,98070.33
+2024-10-01,2024,10,October,Admin & HR,125375.18
+2024-10-01,2024,10,October,Security,61314.93
+2024-10-01,2024,10,October,IT Systems,38686.02
+2024-11-01,2024,11,November,Housekeeping,279506.71
+2024-11-01,2024,11,November,F&B Operations,222125.31
+2024-11-01,2024,11,November,Front Desk,156676.0
+2024-11-01,2024,11,November,Maintenance,114939.1
+2024-11-01,2024,11,November,Utilities,192397.11
+2024-11-01,2024,11,November,Marketing,96111.44
+2024-11-01,2024,11,November,Admin & HR,134432.17
+2024-11-01,2024,11,November,Security,57542.97
+2024-11-01,2024,11,November,IT Systems,41954.81
+2024-12-01,2024,12,December,Housekeeping,288613.72
+2024-12-01,2024,12,December,F&B Operations,167785.02
+2024-12-01,2024,12,December,Front Desk,145711.67
+2024-12-01,2024,12,December,Maintenance,120582.54
+2024-12-01,2024,12,December,Utilities,148156.68
+2024-12-01,2024,12,December,Marketing,82047.08
+2024-12-01,2024,12,December,Admin & HR,129525.59
+2024-12-01,2024,12,December,Security,61404.99
+2024-12-01,2024,12,December,IT Systems,39393.94

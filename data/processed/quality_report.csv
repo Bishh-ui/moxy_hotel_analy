@@ -1,0 +1,8 @@
+dataset,rows,columns,null_cells,null_pct,duplicate_rows
+bookings,8000,31,0,0.0,0
+daily_occupancy,731,20,730,4.993,0
+guests,6666,24,3306,2.066,0
+fb_transactions,15000,19,0,0.0,0
+reviews,2500,11,0,0.0,0
+operational_costs,216,6,0,0.0,0
+marketing_spend,168,10,0,0.0,0
